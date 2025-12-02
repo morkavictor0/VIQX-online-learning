@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VIQX- Online Learning</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+  </head>
+<body class="bg-[#EAF0F6] text-gray-800">
+  <header class="bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <!-- Top Row: Logo + Hamburger -->
+      <div class="flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-[#2F327D]">VIQX</h1>
+
+        <!-- Hamburger Toggle (Small Screens) -->
+        <button id="menu-toggle" class="md:hidden text-[#2F327D] focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex space-x-6 text-sm font-medium text-[#2F327D]">
+          <a href="#" class="hover:text-[#F67766]">Home</a>
+          <a href="#" class="hover:text-[#F67766]">Courses</a>
+          <a href="#" class="hover:text-[#F67766]">Careers</a>
+          <a href="#" class="hover:text-[#F67766]">Blog</a>
+          <a href="#" class="hover:text-[#F67766]">About Us</a>
+        </nav>
+
+        <!-- Auth Buttons (Desktop Only) -->
+        <div class="hidden md:flex space-x-4 text-sm font-medium">
+          <button class="text-[#2F327D]">Login</button>
+          <button class="bg-[#F67766] text-white px-4 py-2 rounded hover:bg-[#e05c4f]">Sign Up</button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav Links (Vertical Layout) -->
+      <div id="mobile-menu" class="hidden flex-col md:hidden mt-4 space-y-4 text-sm font-medium text-[#2F327D]">
+        <a href="#" class="hover:text-[#F67766] block">Home</a>
+        <a href="#" class="hover:text-[#F67766] block">Courses</a>
+        <a href="#" class="hover:text-[#F67766] block">Careers</a>
+        <a href="#" class="hover:text-[#F67766] block">Blog</a>
+        <a href="#" class="hover:text-[#F67766] block">About Us</a>
+        <div class="pt-4 border-t border-gray-200">
+          <button class="text-[#2F327D] mr-4">Login</button>
+          <button class="bg-[#F67766] text-white px-4 py-2 rounded hover:bg-[#e05c4f]">Sign Up</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- JavaScript to toggle mobile menu -->
+  <script>
+    const toggleButton = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    toggleButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+    <!-- 🎯 Hero Section -->
+    <section class="py-16 bg-[#EAF0F6]">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <div class="flex flex-col md:flex-row items-center space-y-10 md:space-y-0 md:space-x-10">
+
+    <!-- Central Circle -->
+    <div class="w-40 h-40 bg-gradient-to-br from-gray-200 to-white border border-gray-400 rounded-full flex items-center justify-center text-center font-bold text-gray-700 shadow-md">
+      Our<br>Courses
+    </div>
+
+    <!-- Course Buttons -->
+    <div class="space-y-6 w-full max-w-md">
+      <!-- Law -->
+      <button  class="flex items-center group focus:outline-none">
+        <div class="w-0 h-0 border-t-[20px] border-b-[20px] border-l-[40px] border-t-transparent border-b-transparent border-l-blue-500"></div>
+        <div class="ml-3 bg-blue-500 text-white px-4 py-2 rounded-r-full font-semibold shadow group-hover:scale-105 transition-transform">
+          Law
+        </div>
+      </button>
+
+      <!-- Economics -->
+      <button  class="flex items-center group focus:outline-none">
+        <div class="w-0 h-0 border-t-[20px] border-b-[20px] border-l-[40px] border-t-transparent border-b-transparent border-l-teal-500"></div>
+        <div class="ml-3 bg-teal-500 text-white px-4 py-2 rounded-r-full font-semibold shadow group-hover:scale-105 transition-transform">
+          Economics
+        </div>
+      </button>
+
+      <!-- Computer Science -->
+      <button class="flex items-center group focus:outline-none">
+        <div class="w-0 h-0 border-t-[20px] border-b-[20px] border-l-[40px] border-t-transparent border-b-transparent border-l-purple-500"></div>
+        <div class="ml-3 bg-purple-500 text-white px-4 py-2 rounded-r-full font-semibold shadow group-hover:scale-105 transition-transform">
+          Engineering
+        </div>
+      </button>
+
+      <!-- Engineering -->
+      <button class="flex items-center group focus:outline-none">
+        <div class="w-0 h-0 border-t-[20px] border-b-[20px] border-l-[40px] border-t-transparent border-b-transparent border-l-pink-500"></div>
+        <div class="ml-3 bg-pink-500 text-white px-4 py-2 rounded-r-full font-semibold shadow group-hover:scale-105 transition-transform">
+          Computer Science
+        </div>
+      </button>
+
+      <!-- Medicine & Surgery -->
+      <button  class="flex items-center group focus:outline-none">
+        <div class="w-0 h-0 border-t-[20px] border-b-[20px] border-l-[40px] border-t-transparent border-b-transparent border-l-orange-400"></div>
+        <div class="ml-3 bg-orange-400 text-white px-4 py-2 rounded-r-full font-semibold shadow group-hover:scale-105 transition-transform">
+          Medicine & Surgery
+        </div>
+      </button>
+
+      <!-- Business Administration -->
+      <button  class="flex items-center group focus:outline-none">
+        <div class="w-0 h-0 border-t-[20px] border-b-[20px] border-l-[40px] border-t-transparent border-b-transparent border-l-yellow-400"></div>
+        <div class="ml-3 bg-yellow-400 text-white px-4 py-2 rounded-r-full font-semibold shadow group-hover:scale-105 transition-transform">
+          Business Administration
+        </div>
+      </button>
+    </div>
+  </div>
+
+
+          <h2 class="text-5xl font-bold text-[#2F327D] leading-tight mb-6">
+           <span class="text-red-400"> Studying</span> Online is now much easier
+          </h2>
+          <p class="text-lg text-[#2F327D] mb-8">
+            TOTC is an interesting platform that will teach you in more an interactive way
+          </p>
+          <div class="flex space-x-4">
+            <button class="bg-red-400 text-white px-6 py-3 rounded-lg text-sm font-semibold hover:bg-[#e05c4f]">
+              Join for free
+            </button>
+            <button class="text-[#F67766] font-semibold underline text-sm shadow-sm">
+              Watch how it works
+            </button>
+          </div>
+        </div>
+        <div>
+          <img src="assests/lovely-teenage-girl-with-curly-hair-posing-yellow-tshirt-min 1.png" alt="Student" class="rounded-xl shadow-xl" height="300px" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 📊 Stats & Class Info -->
+    <section class="bg-white py-12">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8 text-center">
+        <div class="bg-[#F67766]/10 p-6 rounded-lg">
+          <h3 class="text-4xl font-bold text-[#F67766]">250K</h3>
+          <p class="text-[#2F327D] font-medium">Assisted Student</p>
+        </div>
+        <div class="bg-[#2F327D]/10 p-6 rounded-lg">
+          <h3 class="text-lg font-semibold text-[#2F327D]">User Experience Class</h3>
+          <p class="text-sm text-[#2F327D] mb-2">Today at 12.00 PM</p>
+          <button class="bg-[#2F327D] text-white px-4 py-2 rounded hover:bg-[#1e235f] text-sm">
+            Join Now
+          </button>
+        </div>
+        <div class="bg-[#00CBB8]/10 p-6 rounded-lg">
+          <h3 class="text-lg font-semibold text-[#00CBB8]">🎉 Congratulations</h3>
+          <p class="text-sm text-[#2F327D]">Your admission completed</p>
+        </div>
+      </div>
+    </section>
+    
+    <!-- 🌟 Success Section -->
+    <section class="py-16 bg-[#EAF0F6]">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold text-[#2F327D] mb-4">Our Success</h2>
+        <p class="text-[#2F327D] text-base">
+          Ornare id fames interdum porttitor nulla turpis etiam. Ultricies sed ut ut augue sit diam natoque amet net phasellus gravida.
+        </p>
+      </div>
+    </section>
+
+<section class="flex flex-col md:flex-row justify-around m-4">
+    <button>
+        <div class="px-3 text-center">
+        <div class="p-6 rounded-lg">
+          <h3 class="text-4xl font-bold text-[#F67766]">15K+</h3>
+          <p class="text-[#2F327D] font-medium">Assisted Student</p>
+        </div>
+    </div>
+    </button>
+
+    <button>
+        <div class="px-3 text-center">
+        <div class="p-6 rounded-lg">
+          <h3 class="text-4xl font-bold text-[#F67766]">75%</h3>
+          <p class="text-[#2F327D] font-medium">Total Success</p>
+        </div>
+    </div>
+    </button>
+
+    <button>
+        <div class="px-3 text-center">
+        <div class="p-6 rounded-lg">
+          <h3 class="text-4xl font-bold text-[#F67766]">35</h3>
+          <p class="text-[#2F327D] font-medium">Main questions</p>
+        </div>
+    </div>
+    </button>
+
+    <button>
+        <div class="px-3 text-center">
+        <div class="p-6 rounded-lg">
+          <h3 class="text-4xl font-bold text-[#F67766]">26</h3>
+          <p class="text-[#2F327D] font-medium">Chief experts</p>
+        </div>
+    </div>
+    </button>
+
+    <button>
+        <div class="px-3 text-center">
+        <div class="p-6 rounded-lg">
+          <h3 class="text-4xl font-bold text-[#F67766]">16</h3>
+          <p class="text-[#2F327D] font-medium">Years of Experience</p>
+        </div>
+    </div>
+
+    </button>
+    
+  </section>
+
+<!DOCTYPE html>
+
+<div class="bg-gray-50 text-gray-800 font-sans">
+
+  <section class="max-w-6xl mx-auto px-6 py-12">
+    <div class="text-center mb-12">
+      <h1 class="text-4xl font-bold text-indigo-600"><span class="text-blue-900"> All-In-One</span> <span class="text-red-400">Cloud Software</span></h1>
+      <p class="mt-4 text-lg text-gray-600"><span class="text-2xl font-bold text-[#2F327D]">VIQX</span> is one powerful online software suite that combines all the tools needed to run a successful school or office.
+</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Feature 1 -->
+      <div class="bg-white shadow-md rounded-lg p-6 hover:shadow-xl transition">
+        <div class="flex items-center justify-center mb-4">
+          <svg class="w-12 h-12 text-blue-900" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M9 14l6-6m0 0l-6-6m6 6H3"></path>
+          </svg>
+        </div>
+        <h2 class="text-xl font-semibold mb-2">Online Billing, Invoicing & Contracts</h2>
+        <p class="text-gray-600">Simple and secure control of financial and legal transactions. Send customized invoices and contracts effortlessly.</p>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="bg-white shadow-md rounded-lg p-6 hover:shadow-xl transition">
+        <div class="flex items-center justify-center mb-4">
+          <svg class="w-12 h-12 text-blue-900" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M8 7V3m8 4V3m-9 10h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+          </svg>
+        </div>
+        <h2 class="text-xl font-semibold mb-2">Easy Scheduling & Attendance Tracking</h2>
+        <p class="text-gray-600">Schedule and reserve classrooms across campuses. Maintain detailed student attendance records with ease.</p>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="bg-white shadow-md rounded-lg p-6 hover:shadow-xl transition">
+        <div class="flex items-center justify-center mb-4">
+          <svg class="w-12 h-12 text-blue-900" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M17 20h5v-2a4 4 0 00-4-4h-1M9 20H4v-2a4 4 0 014-4h1m0-4a4 4 0 118 0 4 4 0 01-8 0z"></path>
+          </svg>
+        </div>
+        <h2 class="text-xl font-semibold mb-2">Customer Tracking</h2>
+        <p class="text-gray-600">Automate and track emails to individuals or groups. Skilline’s system helps organize your organization efficiently.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+
+<div class="bg-white text-gray-800 font-sans">
+
+  <!-- Header Section -->
+  <section class="text-center py-16 px-4 max-w-3xl mx-auto">
+    <h1 class="text-4xl font-bold text-blue-900">
+      <span class="text-red-400">What is</span> VIQX?
+    </h1>
+    <p class="text-lg text-gray-600 mt-6 leading-relaxed">
+     <span class="text-blue-900 font-bold">VIQX</span> is a platform that allows educators to create online classes whereby they can store the course materials online; manage assignments, quizzes and exams; monitor due dates; grade results and provide students with feedback all in one place.
+    </p>
+  </section>
+
+  <!-- Cards Section -->
+  <section class="grid grid-cols-1 md:grid-cols-2 gap-8 px-4 max-w-6xl mx-auto pb-16">
+
+    <!-- Instructor Card -->
+    <div class="relative h-96 rounded-xl overflow-hidden shadow-lg bg-cover bg-center"
+         style="background-image: url('assests/Rectangle\ 19\ \(1\).png');">
+      <div class="absolute inset-0 bg-blue-900 bg-opacity-40 flex flex-col justify-center items-center text-white text-center p-6">
+        <h2 class="text-xl font-bold mb-4">FOR INSTRUCTOR</h2>
+        <button class=" bg-transparent border border-gray-500 rounded-full px-6 py-2">
+          Start a class today
+        </button>
+      </div>
+    </div>
+
+    <!-- Student Card -->
+    <div class="relative h-96 rounded-xl overflow-hidden shadow-lg bg-cover bg-center"
+         style="background-image: url('assests/Rectangle\ 21.png');">
+      <div class="absolute inset-0 bg-blue-900 bg-opacity-40 flex flex-col justify-center items-center text-white text-center p-6">
+        <h2 class="text-xl font-bold mb-4">FOR STUDENTS</h2>
+        <button class="bg-blue-500 px-6 py-2 rounded-full hover:bg-blue-600 transition">
+          Enter access code
+        </button>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+
+
+
+<DIV>
+  <div class="flex flex-col md:flex-row items-center justify-between px-8 py-16">
+    
+    <!-- Text Section -->
+    <div class="md:w-1/2 space-y-6">
+      <h1 class="text-3xl font-bold text-blue-900">
+        Everything you can do in a physical classroom,<br>
+        <span class="text-red-400">you can do with</span> VIQX
+      </h1>
+      <p class="text-gray-700 text-base leading-relaxed">
+        <span class="font-bold text-blue-900">VIQX</span>’s school management software helps traditional and online schools manage scheduling, attendance, payments and virtual classrooms all in one secure cloud-based system.
+      </p>
+      <a href="#" class="text-blue-900 font-semibold underline">Learn more</a>
+    </div>
+
+    <!-- Image Section -->
+     <div class="W-50">
+      <div class="relative md:w-1/2 mt-10 md:mt-0">
+      <!-- Blue Corner -->
+      <div class="absolute top-0 left-0 w-16 h-16 bg-blue-500 rounded-xl -translate-x-4 -translate-y-4 z-0"></div>
+      <!-- Green Corner -->
+      <div class="absolute bottom-0 right-0 w-16 h-16 bg-red-400 rounded-xl translate-x-4 translate-y-4 z-0"></div>
+      
+      <!-- Image -->
+      <div class="relative z-7">
+        <img src="assests/Light Bulb Book Arrangement Clipart.jpg" alt="BOOKBULB" class="rounded-2xl shadow-lg w-full">
+        <!-- Play Button -->
+        
+      </div>
+    </div>
+     </div>
+    
+  </div>
+</DIV>
+
+
+
+<div>
+
+  <!-- Header -->
+  <header class="text-center py-8">
+    <h1 class="text-4xl font-bold text-blue-900">Our Features</h1>
+    <p class="mt-2 text-gray-600 text-lg">
+      This very extraordinary feature, can make learning activities more efficient
+    </p>
+  </header>
+
+  <!-- Main Layout -->
+  <main class="flex flex-col lg:flex-row items-start justify-center px-6 lg:px-20 gap-12">
+
+    <!-- Left: Video Grid -->
+    <section class="bg-gray-100 p-6 rounded-xl shadow-lg w-full lg:w-2/3">
+      <div class="grid grid-cols-3 gap-4">
+        <!-- Participant 1 -->
+        <div class="relative bg-gray-300 rounded-lg overflow-hidden">
+          <img src="assests/portrait-teacher-giving-online-class 1.png" alt="A. Smith" class="w-full h-auto" />
+          <div class="absolute bottom-0 left-0 bg-black bg-opacity-50 text-white px-2 py-1 text-sm">A. Smith</div>
+        </div>
+
+        <!-- Participant 2 -->
+        <div class="relative bg-gray-300 rounded-lg overflow-hidden">
+          <img src="assests/image 7.png" alt="J. Call" class="w-full h-auto" />
+          <div class="absolute bottom-0 left-0 bg-black bg-opacity-50 text-white px-2 py-1 text-sm">J. Call</div>
+        </div>
+
+        <!-- Participant 3 -->
+        <div class="relative bg-gray-300 rounded-lg overflow-hidden">
+          <img src="assests/image 8.png" alt="A. Patrick Mendoza" class="w-full h-auto" />
+          <div class="absolute bottom-0 left-0 bg-black bg-opacity-50 text-white px-2 py-1 text-sm">A. Patrick Mendoza</div>
+        </div>
+
+        <!-- Participant 4 -->
+        <div class="relative bg-gray-300 rounded-lg overflow-hidden">
+          <img src="assests/image 11.png" alt="Student 4" class="w-full h-auto" />
+          <div class="absolute bottom-0 left-0 bg-black bg-opacity-50 text-white px-2 py-1 text-sm">Student 4</div>
+        </div>
+
+        <!-- Participant 5 -->
+        <div class="relative bg-gray-300 rounded-lg overflow-hidden">
+          <img src="assests/image 10.png" alt="Student 5" class="w-full h-auto" />
+          <div class="absolute bottom-0 left-0 bg-black bg-opacity-50 text-white px-2 py-1 text-sm">Student 5</div>
+        </div>
+
+        <!-- Participant 6 -->
+        <div class="relative bg-gray-300 rounded-lg overflow-hidden">
+          <img src="https://via.placeholder.com/300x200?text=Student+6" alt="Student 6" class="w-full h-auto" />
+          <div class="absolute bottom-0 left-0 bg-black bg-opacity-50 text-white px-2 py-1 text-sm">Student 6</div>
+        </div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="mt-6 flex justify-center gap-4">
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Present</button>
+        <button class="bg-red-500 text-white px-6 py-2 rounded hover:bg-red-600">Call</button>
+      </div>
+    </section>
+
+    <!-- Right: Feature Section -->
+    <aside class="w-full lg:w-1/3 space-y-6">
+      <h2 class="text-2xl font-bold text-blue-800">A user interface designed for the classroom</h2>
+      <ul class="space-y-4 text-gray-700">
+        <li class="flex items-start gap-3">
+          <span class="text-blue-600 font-bold">▣</span>
+          <span>Teachers don’t get lost in the grid view and have a dedicated Podium space.</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-orange-500 font-bold">▣</span>
+          <span>TA’s and presenters can be moved to the front of the class.</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-blue-600 font-bold">▣</span>
+          <span>Teachers can easily see all students and class data at one time.</span>
+        </li>
+      </ul>
+    </aside>
+
+  </main>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- 🧭 Footer -->
+    <footer class="bg-white py-6 border-t">
+      <div class="max-w-7xl mx-auto px-6 text-center text-sm text-gray-500">
+        &copy; 2025 VIQX. All rights reserved.
+      </div>
+    </footer>
+
+  </body>
+</html>
